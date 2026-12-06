@@ -1,0 +1,20 @@
+{
+  "name": "keeper_mlkem",
+  "package": "keeper-mlkem",
+  "version": "1.0.0",
+  "title": "مكتبة keeper_mlkem — مكتبة mlkem للغة APL للغة APL",
+  "description": "مكتبة mlkem للغة APL. كلمات عربية للغة APL تلف حزمة mlkem.",
+  "entry": "keeper_mlkem_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "keeper-mlkem"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "keeper_mlkem"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-keeper_mlkem"
+}
